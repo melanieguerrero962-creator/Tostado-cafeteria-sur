@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carta | Tostado Sur</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* LOGO TOSTADO SUR */
+        .brand-logo {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+        }
+
+        .brand-icon {
+            width: 42px;
+            height: 42px;
+            background-color: rgba(200, 138, 138, 0.18);
+            border: 1.5px solid var(--rosa-viejo);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--rosa-oscuro);
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+
+        .brand-logo:hover .brand-icon {
+            transform: rotate(-8deg);
+            background-color: var(--rosa-viejo);
+            color: #FFF;
+        }
+
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.05;
+        }
+
+        .brand-title {
+            font-family: 'Fraunces', serif;
+            font-size: 1.55rem;
+            font-weight: 700;
+            color: var(--texto-principal);
+            letter-spacing: -0.4px;
+        }
+
+        .brand-title span {
+            color: var(--rosa-oscuro);
+        }
+
+        .brand-subtitle {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 0.68rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--verde-oscuro);
+            margin-top: 2px;
+        }
+
+        /* IMÁGENES EN TARJETAS DE CAFÉ */
+        .coffee-item-img {
+            width: 100%;
+            height: 185px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 1rem;
+            border: 1px solid var(--borde-suave);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="brand-logo" aria-label="Inicio Tostado Sur">
+                <div class="brand-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <ellipse cx="12" cy="12" rx="7" ry="10" transform="rotate(25 12 12)"/>
+                        <path d="M15.5 4.5C13 8.5 11 15.5 8.5 19.5"/>
+                        <path d="M18 3v3M16.5 4.5h3"/>
+                    </svg>
+                </div>
+                <div class="brand-text">
+                    <span class="brand-title">Tostado <span>Sur</span></span>
+                    <span class="brand-subtitle">Café & Tostaduría</span>
+                </div>
+            </a>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="carta.html" class="active">Carta</a></li>
+                    <li><a href="tostaduria.html">Tostaduría</a></li>
+                    <li><a href="espacio.html">El Espacio</a></li>
+                    <li><a href="contacto.html">Contacto y Reservas</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section>
+            <div class="section-header">
+                <span class="badge">Menú de Temporada</span>
+                <h1>Nuestra Carta</h1>
+                <p>Todos nuestros cafés con leche se pueden preparar con leche entera fresca, bebida de avena barista o almendras sin costo adicional.</p>
+            </div>
+
+            <!-- CATEGORÍA 1: CAFÉS DE ESPECIALIDAD -->
+            <div class="menu-category">
+                <h2 class="menu-category-title">Cafés de Especialidad (Barra Espresso)</h2>
+                <div class="grid-3">
+                    <article class="menu-item">
+                        <div>
+                            <img src="imagenes/Espresso entre café y hojas verdes.png" alt="Espresso Doble" class="coffee-item-img">
+                            <div class="menu-item-header">
+                                <h3>Espresso Doble</h3>
+                                <span class="price">$2.600</span>
+                            </div>
+                            <p>Extracción concentrada de 36g de nuestro lote de la casa. Cuerpo equilibrado, dulzor natural y crema avellanada.</p>
+                        </div>
+                        <p class="flavor-notes">Formato: Taza 60 ml · Notas: Cacao y panela</p>
+                    </article>
+
+                    <article class="menu-item">
+                        <div>
+                            <img src="imagenes/Café cremoso con canela y granos.png" alt="Cortado o Macchiato" class="coffee-item-img">
+                            <div class="menu-item-header">
+                                <h3>Cortado / Macchiato</h3>
+                                <span class="price">$2.900</span>
+                            </div>
+                            <p>Doble ristretto manchado con una fina capa de leche texturizada para redondear su acidez sin perder intensidad.</p>
+                        </div>
+                        <p class="flavor-notes">Formato: Vaso 110 ml · Notas: Avellana y caramelo</p>
+                    </article>
+
+                    <article class="menu-item">
+                        <div>
+                            <img src="imagenes/Latte artístico entre granos de café.png" alt="Flat White" class="coffee-item-img">
+                            <div class="menu-item-header">
+                                <h3>Flat White</h3>
+                                <span class="price">$3.400</span>
+                            </div>
+                            <p>Doble shot de espresso integrado con microespuma sedosa y brillante. Cremoso en boca y con protagonismo del café.</p>
+                        </div>
+                        <p class="flavor-notes">Formato: Taza 160 ml · Notas: Chocolate con leche</p>
+                    </article>
+
+                    <article class="menu-item">
+                        <div>
+                            <img src="imagenes/Macchiato de caramelo entre granos de café.png" alt="Latte de la Casa" class="coffee-item-img">
+                            <div class="menu-item-header">
+                                <h3>Latte de la Casa</h3>
+                                <span class="price">$3.600</span>
+                            </div>
+                            <p>Espresso suave acompañado de abundante leche vaporizada. Disponible caliente o en versión Iced Latte con hielo.</p>
+                        </div>
+                        <p class="flavor-notes">Formato: Taza 240 ml / Vaso frío 300 ml · Notas: Vainilla y almendra</p>
+                    </article>
+
+                    <article class="menu-item">
+                        <div>
+                            <img src="imagenes/Tónica de espresso al sol.png" alt="Espresso Tonic" class="coffee-item-img">
+                            <div class="menu-item-header">
+                                <h3>Espresso Tonic</h3>
+                                <span class="price">$3.900</span>
+                            </div>
+                            <p>Agua tónica artesanal servida sobre hielo, doble espresso de perfil cítrico y un twist de pomelo rosado fresco.</p>
+                        </div>
+                        <p class="flavor-notes">Formato: Vaso largo 300 ml · Notas: Cítrico y herbal</p>
+                    </article>
+
+                    <article class="menu-item">
+                        <div>
+                            <img src="imagenes/Café frío bajo luz cálida.png" alt="Cold Brew de 18 Horas" class="coffee-item-img">
+                            <div class="menu-item-header">
+                                <h3>Cold Brew de 18 Horas</h3>
+                                <span class="price">$3.700</span>
+                            </div>
+                            <p>Infusión lenta en frío durante 18 horas que entrega una bebida limpia, de baja acidez y dulzor achocolatado natural.</p>
+                        </div>
+                        <p class="flavor-notes">Formato: Vaso 280 ml · Notas: Cacao amargo y miel</p>
+                    </article>
+                </div>
+            </div>
+            <!-- CATEGORÍA 3: PASTELERÍA Y SALADOS -->
+            <!-- CATEGORÍA 3: PASTELERÍA Y SALADOS -->
+            <div class="menu-category">
+                <h2 class="menu-category-title">Pastelería Artesanal y Salados</h2>
+                <div class="grid-3">
+                    <article class="menu-item">
+                        <div>
+                            <img src="imagenes/cinnamon.jpeg" alt="Rol de Cardamomo y Pistacho" class="coffee-item-img">
+                            <div class="menu-item-header">
+                                <h3>Rol de Cardamomo y Pistacho</h3>
+                                <span class="price">$3.200</span>
+                            </div>
+                            <p>Masa brioche hojaldrada horneada cada mañana, glaseada con almíbar ligero y pistacho triturado.</p>
+                        </div>
+                        <p class="flavor-notes">Formato: Pieza individual tibia</p>
+                    </article>
+
+                    <article class="menu-item">
+                        <div>
+                            <img src="imagenes/budin.jpeg" alt="Budín de Limón y Semillas de Amapola" class="coffee-item-img">
+                            <div class="menu-item-header">
+                                <h3>Budín de Limón y Semillas de Amapola</h3>
+                                <span class="price">$2.900</span>
+                            </div>
+                            <p>Bizcocho húmedo de mantequilla de campo y ralladura de limón sutil con glaseado cítrico.</p>
+                        </div>
+                        <p class="flavor-notes">Formato: Rebanada gruesa · Opción sin lactosa</p>
+                    </article>
+
+                    <article class="menu-item">
+                        <div>
+                            <img src="imagenes/avocado toast.jpeg" alt="Tostada de Masa Madre, Palta y Huevo" class="coffee-item-img">
+                            <div class="menu-item-header">
+                                <h3>Tostada de Masa Madre, Palta y Huevo</h3>
+                                <span class="price">$5.800</span>
+                            </div>
+                            <p>Pan de campo de fermentación lenta, palta laminada, huevo pochado, dukkah de frutos secos y brotes.</p>
+                        </div>
+                        <p class="flavor-notes">Formato: Plato individual · Disponible todo el día</p>
+                    </article>
+
+                    <article class="menu-item">
+                        <div>
+                            <img src="imagenes/croissant de jamon y  queso.jpg" class="coffee-item-img">
+                            <div class="menu-item-header">
+                                <h3>Croissant de Jamón Serrano y Brie</h3>
+                                <span class="price">$5.400</span>
+                            </div>
+                            <p>Croissant artesanal de mantequilla relleno de queso brie fundido, jamón serrano y rúcula fresca.</p>
+                        </div>
+                        <p class="flavor-notes">Formato: Pieza horneada al momento</p>
+                    </article>
+                </div>
+            </div>

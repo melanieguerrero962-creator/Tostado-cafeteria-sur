@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto y Reservas | Tostado sur</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="container navbar">
+            <a href="paginaindexml" class="logo"> Tostado <span>&</span> sur </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="paginainicio.htmio</a></li>
+                    <li><a href="carta.html">Carta</a></li>
+                    <li><a href="tostaduria.html">Tostaduría</a></li>
+                    <li><a href="espacio.html">El Espacio</a></li>
+                    <li><a href="contacto.html" class="active">Contacto y Reservas</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="ubicacion">
+            <div class="section-header">
+                <span class="badge">Contacto Directo</span>
+                <h1>Reservas, Pedidos y Consultas</h1>
+                <p>Escríbenos directamente por aquí sin necesidad de redes sociales. Respondemos todas las solicitudes durante nuestro horario de atención.</p>
+            </div>
+
+            <div class="grid-2">
+                <!-- FORMULARIO DIRECTO -->
+                <div class="card">
+                    <h2 style="font-size: 1.6rem; margin-bottom: 1.2rem;">Envíanos un mensaje</h2>
+                    <form action="#" method="POST" onsubmit="event.preventDefault(); alert('¡Gracias! Hemos recibido tu solicitud. Te confirmaremos a la brevedad por correo o teléfono.');">
+                        <div class="form-group">
+                            <label for="nombre">Nombre completo</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Ej. Camila Morales" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contacto">Correo electrónico o teléfono de contacto</label>
+                            <input type="text" id="contacto" name="contacto" placeholder="Ej. camila@correo.com / +56 9 8765 4321" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="motivo">Motivo de tu mensaje</label>
+                            <select id="motivo" name="motivo">
+                                <option value="reserva">Reserva de mesa (Salón o Patio)</option>
+                                <option value="pedido_grano">Pedido de café en grano / molido</option>
+                                <option value="pasteleria">Encargo especial de pastelería</option>
+                                <option value="consulta">Consulta general / Mayoristas</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="fecha">Fecha y hora estimada (si aplica)</label>
+                            <input type="text" id="fecha" name="fecha" placeholder="Ej. Sábado 11:00 hrs · 4 personas">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mensaje">Detalles de tu reserva o pedido</label>
+                            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos qué necesitas (ej. molienda para prensa francesa, mesa en patio con mascota, etc.)" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Enviar Solicitud</button>
+                    </form>
+                </div>
+
+                <!-- HORARIOS Y DIRECCIÓN -->
+                <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                    <div class="card">
+                        <span class="card-tag">Dónde Estamos</span>
+                        <h3>Dirección del Local</h3>
+                        <p style="margin-bottom: 0.8rem;"><strong>Calle Los Aromos 428, Barrio Italia</strong><br>Providencia, Santiago.</p>
+                        <p>A 4 cuadras de Metro Santa Isabel. Contamos con estacionamiento de bicicletas frente a la terraza.</p>
+                    </div>
+
+                    <div class="card">
+                        <span class="card-tag">Cuándo Venir</span>
+                        <h3>Horarios de Apertura</h3>
+                        <ul style="list-style: none; color: var(--texto-suave); margin-top: 0.5rem;">
+                            <li style="padding: 0.4rem 0; border-bottom: 1px solid var(--borde-suave);"><strong>Martes a Viernes:</strong> 08:30 – 19:30 hrs</li>
+                            <li style="padding: 0.4rem 0; border-bottom: 1px solid var(--borde-suave);"><strong>Sábados y Domingos:</strong> 09:30 – 20:00 hrs</li>
+                            <li style="padding: 0.4rem 0;"><strong>Lunes:</strong> Cerrado (Día de mantenimiento y calibración)</li>
+                        </ul>
+                    </div>
+
+                    <div class="card" style="background-color: rgba(163, 184, 153, 0.25);">
+                        <span class="card-tag">Atención Directa</span>
+                        <h3>Teléfono y Correo</h3>
+                        <p><strong>Teléfono fijo salón:</strong> +56 2 2345 6789</p>
+                        <p><strong>Correo directo:</strong> hola@tostaduriasur.cl
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div>
+                <h4>Tostado sur</h4>
+                <p>Cafetería de especialidad y tostaduría local.</p>
+            </div>
+            <div>
+                <h4>Visítanos</h4>
+                <p>Calle Los Aromos 428, Barrio Italia · Mar a Dom</p>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© 2026 Tostado sur, Tostaduría Local.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
